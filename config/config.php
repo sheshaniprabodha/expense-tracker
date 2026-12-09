@@ -12,5 +12,5 @@ define('DB_CHARSET', 'utf8mb4');
 define('APP_NAME', 'Pocketbook');
 define('CURRENCY', 'Rs. ');         
 define('APP_TIMEZONE', 'Asia/Colombo');
-define('PER_PAGE', 10);           // Rows per page in the transaction list
-define('APP_DEBUG', false);       // true = show technical DB errors (development only)
+define('PER_PAGE', 10);          
+define('APP_DEBUG', false);       
